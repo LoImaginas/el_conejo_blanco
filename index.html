@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>El Conejo Blanco</title>
+
+  <!-- Favicon -->
+  <link rel="icon" type="image/png" href="assets/img/favicon.png">
+
+  <!-- Bootstrap vía CDN -->
+  <link
+    href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css"
+    rel="stylesheet">
+
+</head>
+
+<body>
+
+  <!-- HERO BANNER CON TEXTO -->
+  <div class="container-fluid p-0 position-relative">
+
+    <!-- Imagen banner -->
+    <img
+      src="assets/img/6.jpg"
+      class="img-fluid w-100"
+      style="height: 220px; object-fit: cover;"
+      alt="Banner principal">
+
+<!-- Overlay oscuro -->
+    <div class="position-absolute top-0 start-0 w-100 h-100"
+       style="background: rgba(0,0,0,0.45);">
+    </div>
+
+    <!-- Texto encima -->
+    <div class="position-absolute top-50 start-50 translate-middle text-center">
+      <h1 class="fw-bold text-white text-uppercase"
+        style="text-shadow: 2px 2px 4px rgba(0,0,0,0.7); font-size: 2rem;">
+        El Conejo Blanco
+      </h1>
+      <p class="fw-semibold text-white"
+        style="text-shadow: 2px 2px 4px rgba(0,0,0,0.7); font-size: 1.1rem;">
+        Servicios digitales a tu alcance
+      </p>
+    </div>
+
+  </div>
+
+  <!-- Sección de presentación -->
+  <section class="container my-5">
+    <div class="row align-items-center">
+
+      <!-- Imagen secundaria -->
+      <div class="col-md-6 mb-3">
+        <img
+          src="assets/img/conejo.png"
+          class="img-fluid rounded"
+          alt="Imagen de presentación">
+      </div>
+
+      <!-- Texto -->
+      <div class="col-md-6">
+        <h2 class="fw-bold mb-3">¿Quiénes somos?</h2>
+        <p>
+          Somos una empresa especializada en servicios digitales,
+          diseño web y soluciones tecnológicas para emprendedores y
+          pequeñas empresas. Creamos experiencias intuitivas,
+          funcionales y adaptadas a tus necesidades, para que
+          tu negocio pueda crecer en internet.
+        </p>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- Formulario de contacto -->
+  <section class="container my-5">
+    <h2 class="text-center fw-bold mb-4">Contáctanos</h2>
+
+    <form class="mx-auto" style="max-width: 600px;">
+
+      <div class="mb-3">
+        <label class="form-label">Nombre</label>
+        <input type="text" class="form-control" placeholder="Tu nombre">
+      </div>
+
+      <div class="mb-3">
+        <label class="form-label">Correo</label>
+        <input type="email" class="form-control" placeholder="tu@correo.com">
+      </div>
+
+      <div class="mb-3">
+        <label class="form-label">Mensaje</label>
+        <textarea class="form-control" rows="4" placeholder="Escribe tu mensaje"></textarea>
+      </div>
+
+      <div class="text-center">
+        <button class="btn btn-primary px-4">Enviar</button>
+      </div>
+
+    </form>
+  </section>
+
+  <!-- Bootstrap script -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+
+</body>
+
+</html>
